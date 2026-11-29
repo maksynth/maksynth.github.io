@@ -3,10 +3,10 @@
   EJGCodes - Website Designer & Webmaster
 
 /* SPECIAL THANKS */
-  Bergen Makerspace for helping setup MAK SYNTH workshops!
+  Bergen Makerspace for helping kickstart MAK SYNTH workshops!
 
 /* SITE */
-  Last update: 2026/11/28
+  Last update: 2026/11/29
   Language: English
   Standards: HTML5, CSS3, WCAG 2.2 AA
   Components: Astro, React, GSAP, Lenis, React Bits, Font Awesome Free
