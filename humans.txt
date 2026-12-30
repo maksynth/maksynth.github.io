@@ -9,6 +9,6 @@
   Last update: 2026/12/29
   Language: English
   Standards: HTML5, CSS3, WCAG 2.2 AA
-  Components: Astro, React, Lenis, Font Awesome Free
+  Components: Astro, React, GSAP, Lenis, React Bits, Font Awesome Free
   Fonts: Synthek, M PLUS Rounded 1c, IBM Plex Sans
   Hosting: GitHub Pages
